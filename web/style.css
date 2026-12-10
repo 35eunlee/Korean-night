@@ -98,8 +98,43 @@ input { padding: 9px; border: 1px solid #a8997e; border-radius: 4px; width: 100%
 #feedback, #status { color: var(--red) }
 :lang(vi) #boardTitle img { width: min(100%, 390px) }
 :lang(vi) #event img { width: min(83%, 432px) }
-:lang(vi) .details strong { font-size: 1.2rem; text-wrap: balance }
-:lang(vi) .details small, :lang(vi) .stamp { font-size: 1rem }
+:lang(vi) .details .motif { margin-block: 0 4px }
+:lang(vi) .details strong {
+  max-inline-size: 100%;
+  min-block-size: 2.66em;
+  font-size: 1.2rem;
+  text-wrap: balance;
+}
+:lang(vi) .details small {
+  max-inline-size: min(100%, 22ch);
+  font-size: 1rem;
+  text-wrap: balance;
+}
+:lang(vi) .stamp { font-size: 1rem }
+
+/* Let each row of booths share the height of its artwork, titles, captions and stamps. */
+@supports (grid-template-rows: subgrid) {
+  :lang(vi) .grid { row-gap: 0 }
+  :lang(vi) .booth {
+    display: grid;
+    grid-row: span 4;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: subgrid;
+  }
+  :lang(vi) .details {
+    display: grid;
+    grid-row: 1 / span 3;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: subgrid;
+    align-items: start;
+    align-self: stretch;
+    justify-items: center;
+    gap: 0;
+  }
+  :lang(vi) .details .motif { margin-block-end: 8px }
+  :lang(vi) .details strong { min-block-size: 0; padding-block-end: 4px }
+  :lang(vi) .stamp { grid-row: 4; justify-self: center }
+}
 @media(max-width: 900px) {
   .grid { grid-template-columns: repeat(6,minmax(0,1fr)); row-gap: 10px }
   .booth { grid-column: span 2 }
