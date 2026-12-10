@@ -3,12 +3,15 @@
   "main": "dist/server/index.js",
   "compatibility_date": "2026-12-10",
   "workers_dev": true,
-  "d1_databases": [
+  "durable_objects": {
+    "bindings": [
+      { "name": "STAMP_STORE", "class_name": "StampStore" }
+    ]
+  },
+  "migrations": [
     {
-      "binding": "DB",
-      "database_name": "korean-night-stamps",
-      "database_id": "REPLACE_WITH_D1_DATABASE_ID",
-      "migrations_dir": "drizzle"
+      "tag": "v1",
+      "new_sqlite_classes": ["StampStore"]
     }
   ]
 }

@@ -1,1 +1,9 @@
-{"name":"korean-night-stamps","private":true,"type":"module","scripts":{"build":"node build.mjs"}}
+{
+  "name": "korean-night-stamps",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "deploy": "npm run build && npx --yes wrangler@4.173.0 deploy"
+  }
+}
