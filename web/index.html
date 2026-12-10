@@ -1,0 +1,11 @@
+<!doctype html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>코리안 나잇 · 도장판</title><link rel="stylesheet" href="/style.css"><script type="module" src="/app.js"></script></head><body>
+<header class="top"><nav id="language" aria-label="Language"><button type="button" data-lang="ko">한국어</button><button type="button" data-lang="vi">Tiếng Việt</button></nav></header>
+<main>
+<section class="hero"><div class="hero-copy"><p id="event"></p><h1 id="title"></h1><p class="intro" id="intro"></p><p class="reward-rule" id="rewardRule"></p><button class="primary" id="issue"></button><p id="heroMsg" role="status"></p></div></section>
+<section class="passport" id="passport"><header class="section-head"><div><h2 id="boardTitle"></h2><p id="boardNote"></p></div><div class="count"><strong id="count">0 / 5</strong><span id="countLabel"></span></div></header>
+<div id="progress" class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0"><span></span></div>
+<div class="grid" id="grid"></div><p class="reward" id="reward"></p><p id="status" role="status"></p></section>
+<aside><div><h2 id="afterTitle"></h2><p id="after"></p></div></aside>
+</main><footer>KOREAN NIGHT</footer>
+<dialog id="modal"><form id="modalForm"><button type="button" id="close" class="close" aria-label="Close">×</button><div class="dialog-art" id="art"></div><h2 id="modalTitle"></h2><p id="description"></p><div id="verification"><label id="pinLabel" for="pin"></label><input id="pin" type="password" inputmode="numeric" maxlength="12" autocomplete="off"><button class="primary" id="submit"></button></div><p id="feedback" role="status"></p></form></dialog>
+</body></html>

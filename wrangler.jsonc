@@ -1,0 +1,14 @@
+{
+  "name": "korean-night-stamps",
+  "main": "dist/server/index.js",
+  "compatibility_date": "2026-12-10",
+  "workers_dev": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "korean-night-stamps",
+      "database_id": "REPLACE_WITH_D1_DATABASE_ID",
+      "migrations_dir": "drizzle"
+    }
+  ]
+}
