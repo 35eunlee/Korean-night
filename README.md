@@ -6,7 +6,7 @@
 
 1. Cloudflare에 로그인한 뒤 [Workers & Pages](https://dash.cloudflare.com/?to=%2F%3Aaccount%2Fworkers-and-pages)에서 **Create application** → **GitHub**를 선택합니다. GitHub 연결 승인이 뜨면 **Only select repositories**에서 **Korean-night**를 골라 설치를 승인합니다.
 2. **35eunlee/Korean-night**를 선택합니다. Worker 이름을 **korean-night-stamps**, 배포 브랜치를 **main**, **Deploy command**를 **npm run deploy**로 설정한 뒤 **Deploy**를 누릅니다. 이 명령에서 빌드도 실행하므로 **Build command**는 비워도 됩니다. 도장 기록 저장 공간은 배포할 때 생성됩니다.
-3. 배포한 Worker의 **Settings** → **Variables and Secrets** → **Add**에서 유형을 **Secret**으로 선택합니다. 이름에 **STAFF_CODES**, 값에 스태프가 공통으로 쓸 **6~12자리 숫자**를 입력하고 **Deploy**를 누릅니다. 실제 번호는 Cloudflare에 입력하고 스태프에게만 전달합니다.
+3. 배포한 Worker의 **Settings** → **Variables and Secrets** → **Add**에서 유형을 **Secret**으로 선택합니다. 이름에 **STAFF_CODES**, 값에 스태프가 공통으로 쓸 **4~12자리 숫자**를 입력하고 **Deploy**를 누릅니다. 실제 번호는 Cloudflare에 입력하고 스태프에게만 전달합니다. 번호를 바꿀 때도 같은 메뉴에서 **STAFF_CODES**를 수정하고 **Deploy**를 누릅니다.
 4. Worker의 **Overview**에서 **Visit**을 눌러 참가자 주소를 엽니다. 도장판 발급과 부스 도장 하나를 확인한 뒤 행사에 공유합니다. 주소 끝에 **/?lang=vi**를 붙이면 베트남어로, **/?lang=ko**를 붙이면 한국어로 열립니다.
 
 부스마다 다른 번호를 쓸 때는 Secret 값에 JSON을 입력합니다. 키는 서울 옷방 `clothes`, 한글 키링 `hangul`, 얼쑤 놀이터 `games`, 말랑 공방 `slime`, 달콤한 붓 `cookies`입니다. 각 번호는 문자열로 입력합니다.

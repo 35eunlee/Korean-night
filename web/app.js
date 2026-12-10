@@ -143,7 +143,7 @@ byId('modalForm').addEventListener('submit',async event=>{
  if(!active || busy || byId('verification').hidden) return;
  const entered=pin.value.trim();
  pin.value='';
- if(!/^\d{6,12}$/.test(entered)){byId('feedback').textContent=words().pin;pin.focus();return;}
+ if(!/^\d{4,12}$/.test(entered)){byId('feedback').textContent=words().pin;pin.focus();return;}
  busy=true;byId('submit').disabled=true;
  byId('feedback').textContent='';
  try {

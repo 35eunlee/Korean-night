@@ -1,5 +1,5 @@
 const booths = new Set(['clothes','hangul','games','slime','cookies']);
-const staffCodePattern = /^\d{6,12}$/;
+const staffCodePattern = /^\d{4,12}$/;
 const response = (data, status = 200) => Response.json(data, {status, headers:{'Cache-Control':'no-store'}});
 const fail = (error, status) => response({error}, status);
 
